@@ -143,6 +143,14 @@
       "webring": {
         "enabled": true
       }
+    },
+    {
+      "user": "Bisha",
+      "name": "Bisha",
+      "url": "https://bisha.neocities.org",
+      "webring": {
+        "enabled": true
+      }
     }
   ]
 }
